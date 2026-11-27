@@ -1,6 +1,6 @@
 package com.example.pertemuan11.viewmodel
 
-import AplikasiDataSiswa
+import com.example.pertemuan11.repositori.AplikasiDataSiswa
 import androidx.lifecycle.ViewModelProvider
 import androidx.lifecycle.createSavedStateHandle
 import androidx.lifecycle.viewmodel.CreationExtras

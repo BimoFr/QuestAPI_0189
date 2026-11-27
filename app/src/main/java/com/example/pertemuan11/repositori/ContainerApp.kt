@@ -1,3 +1,5 @@
+package com.example.pertemuan11.repositori
+
 import android.app.Application
 import com.example.pertemuan11.apiservice.ServiceApiSiswa
 import com.example.pertemuan11.repositori.JaringanRepositoryDataSiswa
@@ -16,12 +18,12 @@ interface ContainerApp {
 class DefaultContainerApp : ContainerApp{
     private val baseurl = "http://10.0.2.2/umyTI/"
 
-//    val logging = HttpLoggingInterceptor().apply {
-//        level = HttpLoggingInterceptor.Level.BODY
-//    }
-//    val klien = OkHttpClient.Builder()
-//        .addInterceptor(logging)
-//        .build()
+    val logging = HttpLoggingInterceptor().apply {
+        level = HttpLoggingInterceptor.Level.BODY
+    }
+    val klien = OkHttpClient.Builder()
+        .addInterceptor(logging)
+      .build()
 
     private val retrofit: Retrofit = Retrofit.Builder()
         .baseUrl(baseurl)

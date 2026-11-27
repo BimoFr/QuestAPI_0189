@@ -26,6 +26,7 @@ import androidx.compose.ui.text.input.KeyboardType
 import androidx.lifecycle.viewmodel.compose.viewModel
 import com.example.pertemuan11.R
 import com.example.pertemuan11.uicontroller.route.DestinasiEntry
+import com.example.pertemuan11.view.SiswaTopAppBar
 import com.example.pertemuan11.viewmodel.DetailSiswa
 import com.example.pertemuan11.viewmodel.EntryViewModel
 import com.example.pertemuan11.viewmodel.PenyediaViewModel
@@ -124,10 +125,10 @@ fun FormTambahSiswa(
             singleLine = true
         )
         OutlinedTextField(
-            value = detailSiswa.telepon,
-            onValueChange = { onValueChange(detailSiswa.copy(telepon = it)) },
+            value = detailSiswa.telpon,
+            onValueChange = { onValueChange(detailSiswa.copy(telpon = it)) },
             keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Number),
-            label = { Text(stringResource(R.string.telepon)) },
+            label = { Text(stringResource(R.string.telpon)) },
             modifier = Modifier.fillMaxWidth(),
             enabled = enabled,
             singleLine = true

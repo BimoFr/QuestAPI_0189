@@ -22,7 +22,7 @@ class EntryViewModel(
         return with(uiState) {
             nama.isNotBlank() &&
                     alamat.isNotBlank() &&
-                    telepon.isNotBlank()
+                    telpon.isNotBlank()
         }
     }
 
@@ -61,14 +61,14 @@ data class DetailSiswa(
     val id: Int = 0,
     val nama: String = "",
     val alamat: String = "",
-    val telepon: String = ""
+    val telpon: String = ""
 )
 
 fun DetailSiswa.toDataSiswa(): DataSiswa = DataSiswa(
     id = id,
     nama = nama,
     alamat = alamat,
-    telepon = telepon
+    telpon = telpon
 )
 
 fun DataSiswa.toUiStateSiswa(
@@ -82,5 +82,5 @@ fun DataSiswa.toDetailSiswa(): DetailSiswa = DetailSiswa(
     id = id,
     nama = nama,
     alamat = alamat,
-    telepon = telepon
+    telpon = telpon
 )
