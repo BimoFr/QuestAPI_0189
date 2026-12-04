@@ -38,18 +38,14 @@ fun HostNavigasi(
         composable(DestinasiHome.route) {
             HomeScreen(
                 navigateToItemEntry = { navController.navigate(DestinasiEntry.route) },
-                onDetailClick = {
-                    navController.navigate("${DestinasiDetail.route}/${it}")
-                }
+                onDetailClick = { navController.navigate("${DestinasiDetail.route}/$it") }
             )
         }
         composable(DestinasiEntry.route) {
-            EntrySiswaScreen(
-                navigateBack = { navController.navigate(DestinasiHome.route) }
-            )
+            EntrySiswaScreen(navigateBack = { navController.navigate(DestinasiHome.route) })
         }
         composable(
-            DestinasiDetail.routeWithArgs,
+            route = DestinasiDetail.routeWithArgs,
             arguments = listOf(navArgument(DestinasiDetail.itemIdArg) {
                 type = NavType.IntType
             })
@@ -60,7 +56,7 @@ fun HostNavigasi(
             )
         }
         composable(
-            DestinasiEdit.routeWithArgs,
+            route = DestinasiEdit.routeWithArgs,
             arguments = listOf(navArgument(DestinasiEdit.itemIdArg) {
                 type = NavType.IntType
             })
