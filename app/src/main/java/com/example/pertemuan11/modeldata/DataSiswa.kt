@@ -1,14 +1,12 @@
 package com.example.pertemuan11.modeldata
 
-import kotlinx.serialization.SerialName
 import kotlinx.serialization.Serializable
 
 @Serializable
 data class DataSiswa(
-    val id: Int,
+    val id: Int = 0,
     val nama: String,
     val alamat: String,
-    @SerialName("Telepon")
     val telpon: String
 )
 
