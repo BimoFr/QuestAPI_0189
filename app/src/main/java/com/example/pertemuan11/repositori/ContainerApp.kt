@@ -33,8 +33,7 @@ class DefaultContainerApp : ContainerApp{
                 prettyPrint = true
                 isLenient = true
             }.asConverterFactory("application/json".toMediaType())
-        )
-//        .client(klien)
+        ).client(klien)
         .build()
 
     private val retrofitService : ServiceApiSiswa by lazy {
